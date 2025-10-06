@@ -1,7 +1,9 @@
-package itemController;
+package Repository;
 
 import com.jfoenix.controls.JFXButton;
 import com.jfoenix.controls.JFXTextField;
+import itemController.ItemManagementController;
+import Service.ItemManagementService;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.Initializable;
